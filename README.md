@@ -121,7 +121,7 @@ The following screenshot illustrate the output of the above code snippet.
 
 ## Conclusion
 
-We hope you enjoyed learning how to customize the axis title in Blazor Chart component.
+We hope you enjoyed learning how to plot date-time values in y-axis in Blazor Chart Component.
 
 You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://help.syncfusion.com/chart-sdk/blazor/charts/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to understand how to create and manipulate data.
 
