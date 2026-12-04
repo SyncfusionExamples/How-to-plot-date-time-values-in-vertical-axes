@@ -4,20 +4,20 @@ This article explains how to plot date time values in vertical axis of [Blazor C
 
 ## Features
 
-* Display DateTime values along the chart's vertical (Y) axis.
-* Visualize time-based data using a DateTime axis configuration.
-* Customize date and time display formats for Y-axis labels.
-* Configure axis intervals to control the granularity of DateTime values.
-* Support chronological data representation for analytical scenarios.
-* Improve readability of time-series visualizations with formatted axis labels.
-* Customize axis appearance and behavior through built-in chart properties.
-* Handle date and time data efficiently in Blazor Charts.
-* Demonstrate advanced axis configuration techniques for specialized charting requirements.
+- **DateTime axis on the vertical axis** - Demonstrates how to display DateTime values on the chart's vertical axis instead of the conventional horizontal axis.
+- **Time-based data visualization** - Enables the representation of chronological data in a vertical orientation for specialized charting scenarios.
+- **Custom axis configuration** - Shows how to configure DateTime settings, intervals, and formatting for vertical axes.
+- **Flexible data representation** - Supports visualizing schedules, timelines, and time-dependent measurements in non-traditional chart layouts.
+- **Custom date formatting** - Applies meaningful date and time formats to improve axis readability and interpretation.
+- **Enhanced data analysis** - Helps users analyze trends and patterns in datasets where time values are better represented vertically.
+- **Improved Chart readability** - Organizes DateTime-based information in a clear and structured manner to meet specific reporting requirements.
+- **Interactive Chart experience** - Combines DateTime axis customization with chart features such as tooltips, legends, zooming, and panning.
+- **Syncfusion Chart integration** - Showcases vertical DateTime axis configuration capabilities available in the Syncfusion Blazor Chart component.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -30,13 +30,19 @@ This article explains how to plot date time values in vertical axis of [Blazor C
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `DateTimeYAxis.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd How-to-plot-date-time-values-in-vertical-axes
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
@@ -113,7 +119,7 @@ The following screenshot illustrate the output of the above code snippet.
 
 ![](/date-time-value-in-y-axis.png)
 
-**Conclusion**
+## Conclusion
 
 We hope you enjoyed learning how to customize the axis title in Blazor Chart component.
 
